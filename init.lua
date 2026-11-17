@@ -37,7 +37,7 @@ do
   --  Schedule the setting after `UiEnter` because it can increase startup-time.
   --  Remove this option if you want your OS clipboard to remain independent.
   --  See `:help 'clipboard'`
-  -- vim.schedule(function() vim.o.clipboard = 'unnamedplus' end)
+  vim.schedule(function() vim.o.clipboard = 'unnamedplus' end)
 
   -- Enable break indent
   vim.o.breakindent = true
@@ -606,7 +606,7 @@ do
     -- pyright = {},
     rust_analyzer = {},
     jdtls = {},
-    --
+    ruby_lsp = {},
     -- Some languages (like typescript) have entire language plugins that can be useful:
     --    https://github.com/pmizio/typescript-tools.nvim
     --
