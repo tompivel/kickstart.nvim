@@ -94,6 +94,10 @@ do
   --  See `:help hlsearch`
   vim.keymap.set('n', '<Esc>', '<cmd>nohlsearch<CR>')
 
+  vim.keymap.set('n', '<leader>yp', function()
+    vim.fn.setreg('+', vim.fn.expand '%:p')
+  end, { desc = 'Copy current file path' })
+
   -- Diagnostic Config & Keymaps
   --  See `:help vim.diagnostic.Opts`
   vim.diagnostic.config {
